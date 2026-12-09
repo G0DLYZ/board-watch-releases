@@ -1,5 +1,5 @@
 {
-  "version": "3.1",
-  "file": "BoardWatch-3.1-update.zip",
-  "notes": "New: the Update button. Board Watch now finds new versions by itself and installs them in one click."
+  "version": "3.2",
+  "file": "BoardWatch-3.2-update.zip",
+  "notes": "Farm map: left click opens a miner's menu (rename, copy IP, restart...), right click selects. New: Reset rack layout (asks first). Rename and Restart mining right from the IP Report pop-up and list."
 }
