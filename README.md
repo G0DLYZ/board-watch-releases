@@ -1,15 +1,22 @@
 # Board Watch downloads
 
-**Newest version: 3.1** — [Download BoardWatch-3.1-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.1-update.zip)
+**Newest version: 3.2** — [Download BoardWatch-3.2-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.2-update.zip)
 
 ## Install or update
 1. Download the zip above and unzip it.
-2. Double-click **Update Board Watch to 3.1.bat**. It finds your Board Watch folder, closes Board Watch,
+2. Double-click **Update Board Watch to 3.2.bat**. It finds your Board Watch folder, closes Board Watch,
    installs the new version and starts it again. Settings, history, racks and charts are kept.
    (If Windows says "Windows protected your PC": More info → Run anyway.)
 
 From 3.1 on you don't need to come back here: Board Watch shows an **"Update to x.x"** button at the top
 whenever a new version is published here.
+
+## What's new in 3.2
+- Farm map: **left click** a square opens its menu (open web page, copy IP, rename, restart, blink...).
+  **Right click** selects squares (hold the right button and drag to select many).
+- **Reset rack layout** (Racks... window, or Edit racks): a warning shows first and nothing changes until you press Reset.
+  Empty the racks, or delete everything. A copy of the old layout is saved first.
+- **IP Report**: Rename and Restart mining straight from the pop-up and from the button-press list.
 
 ## What's new in 3.1
 - The Update button: Board Watch looks for new versions by itself (when it opens, then every 6 hours)
