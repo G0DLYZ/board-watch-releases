@@ -1,5 +1,5 @@
 {
-  "version": "3.2.1",
-  "file": "BoardWatch-3.2.1-update.zip",
-  "notes": "Fix: the Update button works on PCs that said CERTIFICATE_VERIFY_FAILED. Includes everything in 3.2: left click opens a miner's menu, right click selects, Reset rack layout, Rename and Restart from IP Report."
+  "version": "3.3",
+  "file": "BoardWatch-3.3-update.zip",
+  "notes": "New: trend arrows on the farm map. Every row of miners shows a small blue (up) or red (down) chart square with the % change of its hashrate vs. its average over 1h, 12h, 24h, 1 week or 1 month. Includes the 3.2.1 certificate fix."
 }
