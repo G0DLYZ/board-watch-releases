@@ -3,8 +3,8 @@
 **Newest version: 3.2.1** — [Download BoardWatch-3.2.1-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.2.1-update.zip)
 
 ## Install or update
-1. Download the zip above and unzip it.
-2. Double-click **Update Board Watch to 3.2.1.bat**. It finds your Board Watch folder, closes Board Watch,
+1. Download the zip above. Right-click it → **Extract All…** → Extract.
+2. In the folder that opens, double-click **Update Board Watch to 3.2.1.cmd**. It finds your Board Watch folder, closes Board Watch,
    installs the new version and starts it again. Settings, history, racks and charts are kept.
    (If Windows says "Windows protected your PC": More info → Run anyway.)
 
