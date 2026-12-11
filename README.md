@@ -1,15 +1,23 @@
 # Board Watch downloads
 
-**Newest version: 3.3** — [Download BoardWatch-3.3-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.3-update.zip)
+**Newest version: 3.4** — [Download BoardWatch-3.4-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.4-update.zip)
 
 ## Install or update
 1. Download the zip above. Right-click it → **Extract All…** → Extract.
-2. In the folder that opens, double-click **Update Board Watch to 3.3.cmd**. It finds your Board Watch folder, closes Board Watch,
+2. In the folder that opens, double-click **Update Board Watch to 3.4.cmd**. It finds your Board Watch folder, closes Board Watch,
    installs the new version and starts it again. Settings, history, racks and charts are kept.
    (If Windows says "Windows protected your PC": More info → Run anyway.)
 
 From 3.1 on you don't need to come back here: Board Watch shows an **"Update to x.x"** button at the top
 whenever a new version is published here.
+
+## What's new in 3.4
+- **Total hashrate** is now what your pools accept: each miner's hashrate less the part of its work the pool rejected
+  (rejected + stale shares). It shows every GH/s, e.g. 11.216244 PH/s, never rounded up. The phone updates use the same number.
+- **Miners alive** (was "Miners watched"): miners that answer right now, with or without faults. Missing miners aren't counted.
+- **No name**: miners that answer but have no worker name / pools set are listed at the bottom of the Miners tab.
+- **Remove from map / Forget is only for now**: the miner comes back by itself when its last IP answers again or its
+  worker name shows up. **Settings → Ignored miners** lists what's hidden, with "Show again".
 
 ## What's new in 3.3
 - Farm map: **trend arrows** at the right edge of every row of miners (a row runs across racks standing side by side).

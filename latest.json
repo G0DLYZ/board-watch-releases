@@ -1,5 +1,5 @@
 {
-  "version": "3.3",
-  "file": "BoardWatch-3.3-update.zip",
-  "notes": "New: trend arrows on the farm map. Every row of miners shows a small blue (up) or red (down) chart square with the % change of its hashrate vs. its average over 1h, 12h, 24h, 1 week or 1 month. Includes the 3.2.1 certificate fix."
+  "version": "3.4",
+  "file": "BoardWatch-3.4-update.zip",
+  "notes": "New: Total hashrate is now what your pools accept (rejected shares taken out) and shows every GH/s, never rounded up. 'Miners watched' is now 'Miners alive' (only miners that answer). Miners with no worker name show in a No name section on the Miners tab. Removed / forgotten miners come back by themselves when their IP or name answers again; Settings -> Ignored miners lists them."
 }
