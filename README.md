@@ -1,15 +1,25 @@
 # Board Watch downloads
 
-**Newest version: 3.4** — [Download BoardWatch-3.4-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.4-update.zip)
+**Newest version: 3.5** — [Download BoardWatch-3.5-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.5-update.zip)
 
 ## Install or update
 1. Download the zip above. Right-click it → **Extract All…** → Extract.
-2. In the folder that opens, double-click **Update Board Watch to 3.4.cmd**. It finds your Board Watch folder, closes Board Watch,
+2. In the folder that opens, double-click **Update Board Watch to 3.5.cmd**. It finds your Board Watch folder, closes Board Watch,
    installs the new version and starts it again. Settings, history, racks and charts are kept.
    (If Windows says "Windows protected your PC": More info → Run anyway.)
 
 From 3.1 on you don't need to come back here: Board Watch shows an **"Update to x.x"** button at the top
 whenever a new version is published here.
+
+## What's new in 3.5
+- **Auto restart** (off until you turn it on: Settings → Auto restart). A miner that makes 0 hashrate, has a hashboard down,
+  or whose mining program stops answering is restarted by itself: first a mining restart, then a full reboot if that didn't help.
+- No API keys: it signs in with the passwords under Settings → Miner passwords. **VNish** uses the VNish password;
+  **stock Antminer** signs in to the miner's web page with the Antminer web password and presses Reboot.
+  LuxOS, Braiins OS and Whatsminer restart mining like the Restart button.
+- Safe by default: waits 10 minutes first, 30 minutes between tries, at most 3 tries per miner a day (then it tells you),
+  at most 5 miners per scan, and nothing restarts when a quarter of the farm fails at once (pool, power or network problem).
+  Every try is in History.
 
 ## What's new in 3.4
 - **Total hashrate** is now what your pools accept: each miner's hashrate less the part of its work the pool rejected
