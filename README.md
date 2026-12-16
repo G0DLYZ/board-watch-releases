@@ -1,15 +1,29 @@
 # Board Watch downloads
 
-**Newest version: 3.5** — [Download BoardWatch-3.5-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.5-update.zip)
+**Newest version: 3.6** — [Download BoardWatch-3.6-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.6-update.zip)
 
 ## Install or update
 1. Download the zip above. Right-click it → **Extract All…** → Extract.
-2. In the folder that opens, double-click **Update Board Watch to 3.5.cmd**. It finds your Board Watch folder, closes Board Watch,
+2. In the folder that opens, double-click **Update Board Watch to 3.6.cmd**. It finds your Board Watch folder, closes Board Watch,
    installs the new version and starts it again. Settings, history, racks and charts are kept.
    (If Windows says "Windows protected your PC": More info → Run anyway.)
 
 From 3.1 on you don't need to come back here: Board Watch shows an **"Update to x.x"** button at the top
 whenever a new version is published here.
+
+## What's new in 3.6
+- **Auto restart is safer.** Miners whose mining program stopped answering now count in the "a quarter of the farm is failing,
+  so hold off" stop, so a switch or firewall problem can't make it reboot the farm. After a power cut it waits the full time
+  again before rebooting. Miners with no power don't block the hung ones. At most 20 auto restarts an hour.
+  **/autorestart off** in Telegram stops it right away.
+- **Reboot** button (miner menu, selection bar, Problems, Telegram /reboot 045), and **In repair**: no alerts and no auto
+  restart for a miner until a date, with a note.
+- **Pools:** new installs no longer assume ViaBTC; the pools most of the farm uses are learned on the first scan. New
+  **pool account** check (the wallet before the dot). A "devfee" pool in slot 1 is no longer hidden. "Set the right pools"
+  shows now/after before it asks.
+- **Alerts:** overheating alert, "keeps restarting" alert, boards already dead at install are reported, a rack that loses
+  power is one message, failed phone alerts are sent again, max 3 pages an hour per miner, quiet hours.
+- Settings, history and state survive a power cut while saving.
 
 ## What's new in 3.5
 - **Auto restart** (off until you turn it on: Settings → Auto restart). A miner that makes 0 hashrate, has a hashboard down,

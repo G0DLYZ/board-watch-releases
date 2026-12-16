@@ -1,5 +1,5 @@
 {
-  "version": "3.5",
-  "file": "BoardWatch-3.5-update.zip",
-  "notes": "New: Auto restart (Settings -> Auto restart, off until you turn it on). A miner with 0 hashrate, a board down, or a mining program that stopped answering is restarted by itself, then rebooted if that didn't help. Uses the passwords under Miner passwords - VNish and stock Antminer need no API key. Waits 10 min first, 30 min between tries, at most 3 tries a day per miner, never when a quarter of the farm fails at once."
+  "version": "3.6",
+  "file": "BoardWatch-3.6-update.zip",
+  "notes": "Safety fixes. Auto restart can't reboot the whole farm when a switch blocks the miners, waits again after a power cut, max 20 an hour, /autorestart off from Telegram. New Reboot button and In repair mode. New installs no longer assume ViaBTC; pool account (wallet) check. Overheating alert, Keeps restarting alert, dead boards at install are reported, failed phone alerts are sent again, quiet hours. Settings and history survive power cuts."
 }
