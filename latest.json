@@ -1,7 +1,7 @@
 {
-  "version": "3.8.1",
-  "file": "BoardWatch-3.8.1-update.zip",
-  "notes": "Restart now works on stock Antminers: instead of failing with 'only allows a full reboot', it reboots the miner and says so. Same for Telegram /restart.",
-  "sha256": "34cb5a99afaa9af53641a45d213e5b714b704fce5de302ba57b737eeb99e74d7",
-  "sig": "AWzW6YjPkTtnFuUHh419fTjzaB25G2y1WRSuQDOTnkdad8Gv2PrtbSvp8UswYHVWzAzRO2Zik6qQruXcxAzVAg=="
+  "version": "3.9",
+  "file": "BoardWatch-3.9-update.zip",
+  "notes": "Trend squares on the farm map are now as big as a miner square and stand right against the end of the full rows, no gap.",
+  "sha256": "6e0e4c05e92f582152d7d219a66ddd77654903b486179b742cc581c8f96dc889",
+  "sig": "Y9sDrUuBP7qVP1j5HQXwnRRwxqko4OCYLr2fTpkEziKCoNpQ8PRHkM9gfrJ4yyQxWRIt6cs7jZHcOpR3/BmtAA=="
 }
