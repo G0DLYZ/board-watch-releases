@@ -1,5 +1,7 @@
 {
-  "version": "3.5",
-  "file": "BoardWatch-3.5-update.zip",
-  "notes": "New: Auto restart (Settings -> Auto restart, off until you turn it on). A miner with 0 hashrate, a board down, or a mining program that stopped answering is restarted by itself, then rebooted if that didn't help. Uses the passwords under Miner passwords - VNish and stock Antminer need no API key. Waits 10 min first, 30 min between tries, at most 3 tries a day per miner, never when a quarter of the farm fails at once."
+  "version": "3.8",
+  "file": "BoardWatch-3.8-update.zip",
+  "notes": "Safer updates and security. If an update doesn't start, the old version is put back by itself, and 'Restore previous version' goes back any time. Updates are now signed, miner passwords are encrypted, a password change can't lock you out of miners, SSH keys are checked, hung miners no longer slow the scan, and many firmware fixes (LuxOS, Braiins, VNish, Antminer). Short new READ ME.",
+  "sha256": "3cb0b0cfb731955a0f712a052b2eb4976e5845f1030444ef1f0e9630eb7d50fe",
+  "sig": "V6noB89g2LuAfiNf3/z7gKjJ46auub4L5RIJfPSAr/4dmjdFZRztrMuDwd6peXi2HCqr2gSg410LGmKOr4ocBQ=="
 }
