@@ -1,15 +1,18 @@
 # Board Watch downloads
 
-**Newest version: 3.8** — [Download BoardWatch-3.8-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.8-update.zip)
+**Newest version: 3.8.1** — [Download BoardWatch-3.8.1-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.8.1-update.zip)
 
 ## Install or update
 1. Download the zip above. Right-click it → **Extract All…** → Extract.
-2. In the folder that opens, double-click **Update Board Watch to 3.8.cmd**. It finds your Board Watch folder, closes Board Watch,
+2. In the folder that opens, double-click **Update Board Watch to 3.8.1.cmd**. It finds your Board Watch folder, closes Board Watch,
    installs the new version and starts it again. Settings, history, racks and charts are kept.
    (If Windows says "Windows protected your PC": More info → Run anyway.)
 
 From 3.1 on you don't need to come back here: Board Watch shows an **"Update to x.x"** button at the top
 whenever a new version is published here.
+
+## What's new in 3.8.1
+- **Restart works on stock Antminers:** instead of failing with "only allows a full reboot", it reboots the miner (the only restart stock firmware has) and says so. Same for Telegram /restart.
 
 ## What's new in 3.8
 - **An update that goes wrong is undone by itself:** if the new version doesn't start within 90 seconds, the old one is put back.
