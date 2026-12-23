@@ -1,7 +1,7 @@
 {
-  "version": "3.9",
-  "file": "BoardWatch-3.9-update.zip",
-  "notes": "Trend squares on the farm map are now as big as a miner square and stand right against the end of the full rows, no gap.",
-  "sha256": "6e0e4c05e92f582152d7d219a66ddd77654903b486179b742cc581c8f96dc889",
-  "sig": "Y9sDrUuBP7qVP1j5HQXwnRRwxqko4OCYLr2fTpkEziKCoNpQ8PRHkM9gfrJ4yyQxWRIt6cs7jZHcOpR3/BmtAA=="
+  "version": "3.10",
+  "file": "BoardWatch-3.10-update.zip",
+  "notes": "Hover a miner to see the TH of each board. Double-click a square to open the miner's web page again (one click still opens the menu).",
+  "sha256": "09681c2c295ce4fc1f161abe136699f2d5941e87bb32455679f32a2da613fbd0",
+  "sig": "jse3+ZRPCSivnBYUoD/Yq34QXGwxg89R6nDsDDyj15ru4uSRpuExjVJahUMeox41nRWmMqudaMQmPbXXANCxCg=="
 }

@@ -1,15 +1,19 @@
 # Board Watch downloads
 
-**Newest version: 3.9** — [Download BoardWatch-3.9-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.9-update.zip)
+**Newest version: 3.10** — [Download BoardWatch-3.10-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.10-update.zip)
 
 ## Install or update
 1. Download the zip above. Right-click it → **Extract All…** → Extract.
-2. In the folder that opens, double-click **Update Board Watch to 3.9.cmd**. It finds your Board Watch folder, closes Board Watch,
+2. In the folder that opens, double-click **Update Board Watch to 3.10.cmd**. It finds your Board Watch folder, closes Board Watch,
    installs the new version and starts it again. Settings, history, racks and charts are kept.
    (If Windows says "Windows protected your PC": More info → Run anyway.)
 
 From 3.1 on you don't need to come back here: Board Watch shows an **"Update to x.x"** button at the top
 whenever a new version is published here.
+
+## What's new in 3.10
+- **TH of each board:** hover a square on the farm map and each board's box shows the TH/s that board makes, instead of just "ok".
+- **Double-click a square to open the miner's web page** again. One click still opens the menu; it waits about a third of a second for a second click.
 
 ## What's new in 3.9
 - **Trend squares as big as miner squares:** the trend squares on the farm map are now the same size as a miner square and stand in one column right against the end of the full rows, no gap.
