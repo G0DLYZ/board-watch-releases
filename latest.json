@@ -1,7 +1,7 @@
 {
-  "version": "3.10",
-  "file": "BoardWatch-3.10-update.zip",
-  "notes": "Hover a miner to see the TH of each board. Double-click a square to open the miner's web page again (one click still opens the menu).",
-  "sha256": "09681c2c295ce4fc1f161abe136699f2d5941e87bb32455679f32a2da613fbd0",
-  "sig": "jse3+ZRPCSivnBYUoD/Yq34QXGwxg89R6nDsDDyj15ru4uSRpuExjVJahUMeox41nRWmMqudaMQmPbXXANCxCg=="
+  "version": "3.11",
+  "file": "BoardWatch-3.11-update.zip",
+  "notes": "Fixes from a full review: alerts and auto restart that keep going, \"Set the right pools\" always asks first, Stop watching asks first (and can start again after 1 hour), Search on the map, and a window that fits smaller screens.",
+  "sha256": "8de589e56f5ac52d88c3b691a5d1f2a0f458faf2d3f1fca4326037931653d1c8",
+  "sig": "mkVeENVJq2FMCL/e66V341Rff2Byj5lB8/od0T1lpNGFMjSUnOOu5DLpvMGaUdjfxRBxNPlkTKaXe8GkzRwlDg=="
 }
