@@ -1,15 +1,18 @@
 # Board Watch downloads
 
-**Newest version: 3.11** — [Download BoardWatch-3.11-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.11-update.zip)
+**Newest version: 3.11.1** — [Download BoardWatch-3.11.1-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.11.1-update.zip)
 
 ## Install or update
 1. Download the zip above. Right-click it → **Extract All…** → Extract.
-2. In the folder that opens, double-click **Update Board Watch to 3.11.cmd**. It finds your Board Watch folder, closes Board Watch,
+2. In the folder that opens, double-click **Update Board Watch to 3.11.1.cmd**. It finds your Board Watch folder, closes Board Watch,
    installs the new version and starts it again. Settings, history, racks and charts are kept.
    (If Windows says "Windows protected your PC": More info → Run anyway.)
 
 From 3.1 on you don't need to come back here: Board Watch shows an **"Update to x.x"** button at the top
 whenever a new version is published here.
+
+## What's new in 3.11.1
+- **Updates no longer stop with "[WinError 5] Access is denied"** when OneDrive or an antivirus is busy with the Board Watch folder. If an update can't be installed, everything is put back and Board Watch starts again.
 
 ## What's new in 3.11
 - **Alerts always get through:** history.csv open in Excel, a full disk or one wrong phone number no longer stops them. A rack that goes dark is one line instead of one per miner.

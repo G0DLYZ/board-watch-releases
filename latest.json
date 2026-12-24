@@ -1,7 +1,7 @@
 {
-  "version": "3.11",
-  "file": "BoardWatch-3.11-update.zip",
-  "notes": "Fixes from a full review: alerts and auto restart that keep going, \"Set the right pools\" always asks first, Stop watching asks first (and can start again after 1 hour), Search on the map, and a window that fits smaller screens.",
-  "sha256": "8de589e56f5ac52d88c3b691a5d1f2a0f458faf2d3f1fca4326037931653d1c8",
-  "sig": "mkVeENVJq2FMCL/e66V341Rff2Byj5lB8/od0T1lpNGFMjSUnOOu5DLpvMGaUdjfxRBxNPlkTKaXe8GkzRwlDg=="
+  "version": "3.11.1",
+  "file": "BoardWatch-3.11.1-update.zip",
+  "notes": "Updates no longer stop with \"Access is denied\" when OneDrive or an antivirus is busy with the Board Watch folder. If an update can't be installed, everything is put back and Board Watch starts again.",
+  "sha256": "02a5978fc2f2eeb9f0dac5beddc9dbf4edfe5ea1df580d303d2f1071c78318bf",
+  "sig": "7maAJSJVguWaDt5Vw8uRbwW8dUNj8heTMP+7HDtG51X3PYCcYNkFTElpnOH39BykY0ACHhulQ7POostWP1qFDA=="
 }
