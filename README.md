@@ -12,7 +12,8 @@ From 3.1 on you don't need to come back here: Board Watch shows an **"Update to 
 whenever a new version is published here.
 
 ## What's new in 3.11.1
-- **Updates no longer stop with "[WinError 5] Access is denied"** when OneDrive or an antivirus is busy with the Board Watch folder. If an update can't be installed, everything is put back and Board Watch starts again.
+- **Updates no longer stop with "[WinError 5] Access is denied"** when OneDrive or an antivirus is busy with the Board Watch folder.
+- **A warning when an update is blocked:** it says what happened and what to do, puts everything back and starts Board Watch again. If Board Watch is in a OneDrive folder, it says so before you update.
 
 ## What's new in 3.11
 - **Alerts always get through:** history.csv open in Excel, a full disk or one wrong phone number no longer stops them. A rack that goes dark is one line instead of one per miner.
