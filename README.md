@@ -1,15 +1,24 @@
 # Board Watch downloads
 
-**Newest version: 3.10** — [Download BoardWatch-3.10-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.10-update.zip)
+**Newest version: 3.11** — [Download BoardWatch-3.11-update.zip](https://github.com/G0DLYZ/board-watch-releases/raw/main/BoardWatch-3.11-update.zip)
 
 ## Install or update
 1. Download the zip above. Right-click it → **Extract All…** → Extract.
-2. In the folder that opens, double-click **Update Board Watch to 3.10.cmd**. It finds your Board Watch folder, closes Board Watch,
+2. In the folder that opens, double-click **Update Board Watch to 3.11.cmd**. It finds your Board Watch folder, closes Board Watch,
    installs the new version and starts it again. Settings, history, racks and charts are kept.
    (If Windows says "Windows protected your PC": More info → Run anyway.)
 
 From 3.1 on you don't need to come back here: Board Watch shows an **"Update to x.x"** button at the top
 whenever a new version is published here.
+
+## What's new in 3.11
+- **Alerts always get through:** history.csv open in Excel, a full disk or one wrong phone number no longer stops them. A rack that goes dark is one line instead of one per miner.
+- **Auto restart** isn't held up any more by miners without power. Passwords follow a miner to its new IP, and newer Whatsminers use the right one.
+- **Set the right pools** always asks first and lists the worker names it keeps, puts back or skips.
+- **Stop watching** asks first: for 1 hour (it starts again by itself) or until you start it. An amber bar shows while nobody is watching.
+- **Farm map:** Search works on it, wrong pools are a steady purple frame, and dead boards show on the temperature view too.
+- **The window fits smaller screens** (from 1100 x 680) and Windows display scaling. Settings scrolls. F5 scans, Ctrl+F searches, Ctrl+1 to Ctrl+5 open the pages.
+- **Phone updates:** tests use what is in the boxes without saving it, and there is a "Test call".
 
 ## What's new in 3.10
 - **TH of each board:** hover a square on the farm map and each board's box shows the TH/s that board makes, instead of just "ok".
